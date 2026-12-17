@@ -177,6 +177,14 @@ a.bt_novo {
 #avaliacoes_google .avaliacoes_lista p.autor a { color: var(--verde-escuro); font-weight: 700; }
 #avaliacoes_google .avaliacoes_lista .fonte { color: #888; }
 
+/* Texto só para leitores de tela e Google (não aparece na tela) */
+.so_leitor {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
 /* Banners da página inicial (17/12/2026): a imagem aparece inteira, sem cortar o texto que vem dentro dela.
    Computador: proporção do banner (1600x750). Celular (até 700px): versão quadrada, abaixo do menu. */
 #pag_index #banner .mask_img {

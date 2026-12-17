@@ -3243,7 +3243,7 @@ form input[type="number"] {
 #conteudo_fale_conosco form button[type="submit"],
 #conteudo_fale_conosco .direita a,
 #conteudo_fale_coordenador a {
-    background: #c0cb7d url(../imagens/seta_bt.png) center right 16px no-repeat;
+    background: #c0cb7d url(../imagens/seta_direita_branca.png) center right 16px no-repeat;
     display: flex;
     justify-content: center;
     border: none;
@@ -3264,14 +3264,14 @@ form input[type="number"] {
     padding-right: 71px;
 }
 #conteudo_fale_conosco .direita a.whats {
-    background: #23ca62 url(../imagens/seta_bt.png) center right 21px no-repeat;
+    background: #23ca62 url(../imagens/seta_direita_branca.png) center right 21px no-repeat;
     padding-top: 12px;
     height: 54px;
     margin-bottom: 10px;
     border-radius: 27px;
 }
 #conteudo_fale_conosco .direita a.chegar {
-    background: #b4b4b4 url(../imagens/icon_local.png) center right 21px no-repeat;
+    background: #b4b4b4 url(../imagens/icon_maps.png) center right 21px no-repeat;
     margin-top: 10px;
 }
 #conteudo_fale_conosco .direita iframe {
@@ -3464,7 +3464,7 @@ form input[type="number"] {
 .menu_mobile .info_rodape{
     position: relative;
     width: 100%;
-    background: url(../imagens/info_rodape.png) center top no-repeat;
+    background: none;
     background-size: 60px 54px;
     -moz-background-size: 60px 54px;
     -webkit-background-size: 60px 54px;
