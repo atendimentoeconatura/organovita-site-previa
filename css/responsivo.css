@@ -1,0 +1,1136 @@
+@media(max-height: 900px) {
+    #video .mask_video {
+        height: 650px;
+    }
+}
+@media(max-height: 650px) {
+    #pag_index #banner .mask_img,
+    #pag_quem_somos #banner .mask_img,
+    #pag_qualidade #banner .mask_img,
+    #pag_marcas #banner .mask_img:not(#pag_marcas #banner .conteudo .mask_img) {
+        height: 100vh !important;
+    }
+    #pag_organoturismo #banner .mask_img, #pag_organoturismo_interno #banner .mask_img {
+        height: 55vh !important;
+    }
+    #pag_marcas #banner .conteudo .mask_img {
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+}
+@media(max-width: 1680px) {
+    header .centro {
+        width: calc(100% - 90px);
+    }
+    header nav.nav1,
+    header nav.nav2 {
+        column-gap: 40px;
+    }
+    #pag_index #banner .anterior {
+        left: 45px;
+    }
+    #pag_index #banner .proximo {
+        right: 45px;
+    }
+    #quem_somos article {
+        padding-left: 60px;
+    }
+    #marcas .centro, #avaliacoes_google .centro {
+        max-width: calc(100% - 90px);
+    }
+    #banner_duplo .sustentabilidade, #banner_duplo .qualidade {
+        height: 700px;
+        padding-left: 60px;
+        padding-right: 20px;
+    }
+    #banner_duplo h2 {
+        margin-top: 80px;
+    }
+    footer .top,
+    footer .meio {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+    #banner .centro,
+    #produtos_marca .centro {
+        max-width: calc(100% - 90px);
+    }
+    #categorias h2,
+    #quem_somos .bottom h2,
+    #marcas h2,
+    #banner_duplo h2,
+    #novidades h2,
+    #timeline h2, #geral_blog :is(h1,h2).principal,
+    #certificacoes h2,
+    #pag_fale_conosco #banner h2, #pag_fale_coordenador #banner h2,
+    #avaliacoes_google h2 {
+        font-size: 48px;
+    }
+    #quem_somos h2 {
+        font-size: 38px;
+    }
+    .listagem_marcas li .mask_img {
+        height: 260px;
+    }
+    #quem_somos .bottom .mask_img {
+        height: 470px;
+    }
+    .listagem_novidades {
+        grid-template-columns: 1.5fr 1fr;
+    }
+    .listagem_novidades .mais_noticias .mask_img {
+        padding-top: 30%;
+    }
+    #video .mask_video {
+        height: 530px;
+    }
+    #video .mask_video .bt_play {
+        background-size: auto 65px;
+        padding-top: 88px;
+        font-size: 18px;
+    }
+    #geral_blog .toppost span.conteudo h2 {
+        font-size: 20px;
+    }
+    #pag_blog_interno #geral_blog :is(h1,h2).titulo {
+        font-size: 38px;
+    }
+    #pag_blog_interno #geral_blog .mask_img:not(#pag_blog_interno #geral_blog .mais_noticias .mask_img) {
+        height: 450px;
+    }
+    header nav a {
+        font-size: 12px;
+    }
+    header nav.nav1, header nav.nav2 {
+        column-gap: 26px;
+    }
+}
+@media(max-width: 1551px) {
+    #quem_somos .bottom > div,
+    #quem_somos .bottom .mask_img {
+        max-width: 1280px;
+    }
+    .listagem_novidades {
+        max-width: calc(100% - 90px);
+    }
+    footer .top {
+        grid-template-columns: 600px 250px 240px 1fr;
+    }
+    footer .top .novidades h2 {
+        font-size: 40px;
+    }
+    #timeline h2 span {
+        width: 450px;
+    }
+    #geral_blog :is(h1,h2).principal span {
+        width: 520px;
+    }
+    #pag_quem_somos #banner .conteudo, #pag_qualidade #banner .conteudo, #pag_organoturismo #banner .conteudo, #pag_organoturismo_interno #banner .conteudo, #pag_marcas #banner .conteudo {
+        max-width: calc(100% - 90px);
+    }
+    #sobre .centro {
+        max-width: calc(100% - 180px);
+    }
+    #produtos_marca .listagem{
+        grid-template-columns: repeat(5, 1fr);
+    }
+    #pag_marcas #banner .conteudo .mask_img {
+        height: 350px;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+}
+@media(max-width: 1466px) {
+    #categorias .centro,
+    #loja .centro,
+    #video,
+    #timeline .centro,
+    #certificacoes .centro,
+    #experiencias .centro,
+    #evento_aberto .centro,
+    #geral_blog .centro {
+        max-width: calc(100% - 90px);
+    }
+    #categorias h3 {
+        font-size: 28px;
+        margin-left: 15px;
+    }
+    #quem_somos .bottom > div, #quem_somos .bottom .mask_img {
+        max-width: 1180px;
+    }
+    #quem_somos .bottom .mask_img h3 {
+        margin-left: 150px;
+    }
+    main .listagem_produtos {
+        column-gap: 50px;
+    }
+    footer .top, footer .meio {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    #timeline h2 span {
+        width: 415px;
+    }
+    /*#timeline ul {
+        column-gap: 90px;
+    }*/
+    #geral_blog :is(h1,h2).principal span {
+        width: 480px;
+    }
+    #geral_blog .toppost .mask_img {
+        width: 100%;
+    }
+    #geral_blog .mais_noticias {
+        grid-template-columns: 1fr 449px;
+    }
+    #pag_blog_interno #geral_blog :is(h1,h2).titulo {
+        font-size: 40px;
+        line-height: 40px;
+        max-width: 650px;
+    }
+    header nav.nav1 {
+        transform: translateX(-45%);
+    }
+    header nav.nav1, header nav.nav2 {
+        column-gap: 18px;
+    }
+    #pag_blog_interno #geral_blog .esquerda {
+        padding-left: 70px;
+    }
+    #pag_blog_interno #geral_blog h4 {
+        margin-left: 70px;
+    }
+    #loja h2:not(main .listagem_produtos h2, #produto_comprar h2), #mais_vendidos h2:not(main .listagem_produtos h2), #certificacoes h2, #categorias h2, #quem_somos .bottom h2, #marcas h2, #banner_duplo h2, #novidades h2, #timeline h2, #geral_blog :is(h1,h2).principal, #avaliacoes_google h2 {
+        font-size: 42px;
+    }
+    #quem_somos .bottom .mask_img h3, #pag_quem_somos #banner h3, #pag_qualidade #banner h3, #pag_organoturismo #banner h3, #pag_organoturismo_interno #banner h3 {
+        font-size: 38px;
+    }
+    #geral_blog .toppost .mask_img {
+        height: 440px;
+    }
+    header nav a.bt_sustentabilidade:not(header .menu_mobile nav a.sustentabilidade) {
+        display: none;
+    }
+}
+@media(max-width: 1366px) {
+    #categorias h2, #quem_somos .bottom h2, #marcas h2, #banner_duplo h2, #novidades h2, #certificacoes h2, #timeline h2, #geral_blog :is(h1,h2).principal, #avaliacoes_google h2 {
+        font-size: 46px;
+    }
+    #quem_somos h2 {
+        font-size: 38px;
+    }
+    #quem_somos .bottom > div, #quem_somos .bottom .mask_img {
+        max-width: 1100px;
+    }
+    .listagem_novidades {
+        grid-template-columns: 750px 1fr;
+    }
+    main .listagem_produtos a {
+        grid-template-columns: 120px 262px;
+    }
+    main .listagem_produtos {
+        column-gap: 40px;
+    }
+    footer .top {
+        grid-template-columns: 550px 230px 220px 1fr;
+    }
+    footer .top .novidades h2 {
+        font-size: 38px;
+    }
+    #timeline h2 span {
+        width: 380px;
+    }
+    /*#timeline ul {
+        column-gap: 62px;
+    }*/
+    .listagem_certificacoes h3 {
+        font-size: 28px;
+    }
+    #pag_qualidade #sobre .esquerda {
+        padding-top: 40px;
+    }
+    #sobre .mask_img {
+        height: 750px;
+    }
+    #geral_blog :is(h1,h2).principal span {
+        width: 450px;
+    }
+    #pag_blog_interno #geral_blog .esquerda {
+        padding-left: 50px;
+    }
+    #pag_blog_interno #geral_blog h4 {
+        margin-left: 50px;
+    }
+    #pag_blog_interno #geral_blog .esquerda p {
+        max-width: 640px;
+    }
+    #produtos_marca .listagem {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    #quem_somos p,
+    #quem_somos .bottom p,
+    #marcas p,
+    #banner_duplo p,
+    .listagem_novidades .mais_noticias h3,
+    #avaliacoes_google p  {
+        font-size: 18px;
+    }
+    #pag_organoturismo #banner .mask_img, #pag_organoturismo_interno #banner .mask_img {
+        height: 75vh !important;
+    }
+}
+@media(max-width: 1000px) {
+    header nav.nav1, header nav.nav2 {
+        display: none;
+    }
+    header .centro, #categorias .centro, #loja .centro, #video, #timeline .centro, #certificacoes .centro, #experiencias .centro, #evento_aberto .centro, #geral_blog .centro,
+    #marcas .centro, #banner_duplo .centro, #novidades .centro, footer .centro, #chamada .centro, #avaliacoes_google .centro {
+        max-width: calc(100% - 40px);
+    }
+    #pag_index #banner .anterior {
+        left: 20px;
+    }
+    #pag_index #banner .proximo {
+        right: 20px;
+    }
+    .listagem_categorias {
+        grid-template-columns: unset;
+        grid-auto-flow: column;
+        grid-auto-columns: 85%;
+        overflow-x: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    #categorias h2, #quem_somos .bottom h2, #marcas h2, #banner_duplo h2, #novidades h2, #certificacoes h2, #timeline h2, #geral_blog :is(h1,h2).principal, #avaliacoes_google h2 {
+        font-size: 40px;
+    }
+    #quem_somos .centro {
+        max-width: calc(100% - 40px);
+        display: flex;
+        flex-direction: column;
+        row-gap: 50px;
+    }
+    #quem_somos article {
+        padding-top: 20px;
+        padding-left: 0;
+    }
+    #quem_somos .bottom > div {
+        max-width: calc(100% - 80px);
+    }
+    #quem_somos .bottom {
+        padding-top: 45px;
+    }
+    #quem_somos .bottom .mask_img {
+        height: 300px;
+    }
+    #quem_somos .bottom .mask_img .conteudo {
+        background-size: contain;
+    }
+    #quem_somos .bottom .mask_img h3 {
+        font-size: 30px;
+        height: 76px;
+        margin-bottom: 38px;
+        padding-left: 50px;
+        padding-right: 65px;
+        margin-left: 120px;
+    }
+    #quem_somos .bottom .mask_img h3 .linha1, #quem_somos .bottom .mask_img h3 .linha2 {
+        width: 50px !important;
+        height: 3px !important;
+    }
+    #quem_somos .bottom .mask_img .conteudo {
+        background: url(../imagens/forma_quem_somos.png) left bottom -20px no-repeat;
+        background-size: 880px;
+    }
+    .listagem_marcas {
+        grid-template-columns: unset;
+        grid-auto-flow: column;
+        grid-auto-columns: 85%;
+        overflow: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    #geral_blog .toppost {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .listagem_marcas::-webkit-scrollbar,
+    .listagem_categorias::-webkit-scrollbar,
+    #geral_blog .toppost::-webkit-scrollbar {
+        display: none;  /* Safari and Chrome */
+        opacity: 0;
+        width: 0;
+        background: transparent;
+    }
+    #banner_duplo .centro {
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+    }
+    #banner_duplo .sustentabilidade, #banner_duplo .qualidade {
+        height: fit-content;
+        padding: 40px !important;
+    }
+    #banner_duplo h2 {
+        margin-top: 0;
+    }
+    .listagem_novidades {
+        max-width: calc(100% - 80px);
+        grid-template-columns: 1fr;
+        row-gap: 20px;
+    }
+    .listagem_novidades h4 {
+        margin-left: 20px;
+    }
+    .listagem_novidades h3 {
+        font-size: 30px;
+        line-height: 34px;
+        letter-spacing: 2px;
+        margin-left: 20px;
+        margin-bottom: 20px;
+        margin-right: 20px;
+    }
+    .listagem_novidades .mais_noticias {
+        flex-direction: row;
+        column-gap: 15px;
+    }
+    .listagem_novidades .mais_noticias h3 {
+        font-size: 20px;
+        line-height: 26px;
+        margin-right: 0;
+    }
+    main .listagem_produtos {
+        grid-template-columns: 1fr;
+    }
+    footer .top {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-bottom: 100px;
+    }
+    footer .top .novidades p {
+        max-width: unset;
+    }
+    footer .nav_institucional h3, footer .nav_loja h3 {
+        bottom: -30px;
+    }
+    footer .meio {
+        flex-direction: column;
+        padding-top: 90px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    footer .meio h3 {
+        text-align: center;
+    }
+    footer .meio .div2 {
+        margin-top: 20px;
+    }
+    #banner .centro, #produtos_marca .centro {
+        max-width: calc(100% - 40px);
+    }
+    #pag_quem_somos #banner .conteudo, #pag_qualidade #banner .conteudo, #pag_organoturismo #banner .conteudo, #pag_organoturismo_interno #banner .conteudo, #pag_marcas #banner .conteudo {
+        display: flex;
+        flex-direction: column-reverse;
+        row-gap: 20px;
+    }
+    #pag_quem_somos #banner h3, #pag_qualidade #banner h3, #pag_organoturismo #banner h3, #pag_organoturismo_interno #banner h3 {
+        margin-right: auto;
+    }
+    #pag_quem_somos #banner article, #pag_qualidade #banner article, #pag_organoturismo #banner article, #pag_organoturismo_interno #banner article, #pag_marcas #banner article {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #sobre .centro {
+        max-width: calc(100% - 40px);
+        grid-template-columns: 1fr;
+    }
+    #sobre .esquerda {
+        padding-top: 30px;
+    }
+    #sobre .direita {
+        padding-left: 0;
+        margin-top: 40px !important;
+    }
+    #video {
+        margin-top: 40px;
+    }
+    #video .mask_video {
+        height: unset;
+        padding-top: 100%;
+    }
+    #video .mask_video video,
+    #video .mask_video iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    #video .mask_video iframe {
+        z-index: 3;
+    }
+    #video .mask_video .bt_play {
+        background-size: 50px;
+        padding-top: 80px;
+    }
+    #timeline h2 span {
+        width: calc(50% - 175px);
+    }
+    #timeline ul {
+        grid-template-columns: repeat(2, 1fr);
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+        column-gap: 120px;
+    }
+    /*#timeline li:nth-child(2n)::after {
+        display: none;
+    }*/
+    #timeline li:nth-child(4n) p, #timeline li:last-child p {
+        width: 265px;
+    }
+    #chamada .mask_img {
+        width: calc(100% - 100px);
+        height: auto;
+    }
+    .listagem_certificacoes {
+        grid-template-columns: unset;
+        grid-auto-flow: column;
+        grid-auto-columns: 420px;
+        overflow-x: scroll;
+        overflow-x: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .listagem_certificacoes::-webkit-scrollbar {
+        display: none;  /* Safari and Chrome */
+        opacity: 0;
+        width: 0;
+        background: transparent;
+    }
+    #pag_qualidade #sobre {
+        margin-top: 20px;
+    }
+    #pag_qualidade #marcas h2 {
+        margin-top: 40px;
+    }
+    .listagem_experiencias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #pag_organoturismo_interno #banner article {
+        width: 570px;
+    }
+    #evento_aberto .imagens li:nth-child(3) {
+        display: none;
+    }
+    #evento_aberto .imagens {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    #evento_aberto .imagens li:nth-child(4) .mask_img, #evento_aberto .imagens li:nth-child(5) .mask_img {
+        padding-top: 59.5%;
+    }
+    #evento_aberto .bottom {
+        grid-template-columns: 1fr;
+    }
+    #evento_aberto .esquerda {
+        padding-left: 0;
+        margin-right: 0;
+    }
+    #evento_aberto .direita {
+        padding-top: 40px;
+        padding-left: 0;
+    }
+    #pag_organoturismo_interno #experiencias .centro {
+        padding-top: 40px;
+    }
+    #geral_blog :is(h1,h2).principal span {
+        width: calc(50% - 140px);
+    }
+    #geral_blog .toppost {
+        grid-template-columns: unset;
+        grid-auto-flow: column;
+        grid-auto-columns: 85%;
+        column-gap: 16px;
+        overflow-x: scroll;
+    }
+    #geral_blog .mais_noticias {
+        grid-template-columns: 1fr;
+    }
+    #geral_blog .mais_noticias .direita h2.destaques {
+        margin-top: 30px;
+    }
+    #geral_blog .mais_noticias .direita .top .mask_img,
+    #geral_blog .mais_noticias .direita .bottom .mask_video {
+        width: 100%;
+        padding-top: 75.08%;
+        height: unset;
+        top: 0;
+    }
+    #geral_blog .mais_noticias .direita .top .mask_img img,
+    #geral_blog .mais_noticias .direita .bottom .mask_video video,
+    #pag_blog_interno #geral_blog .mask_img img:not(#pag_blog_interno #geral_blog .mais_noticias .mask_img img) {
+        position: absolute;
+        height: 100%;
+        top: 0;
+        left: 0;
+    }
+    #geral_blog .mais_noticias .direita .top .mask_img,
+    #geral_blog .mais_noticias .direita .bottom .mask_video,
+    #pag_blog_interno #geral_blog .mask_img:not(#pag_blog_interno #geral_blog .mais_noticias .mask_img) {
+        width: 100%;
+        padding-top: 47.06%;
+        height: unset;
+        top: 0;
+    }
+    #pag_blog_interno #geral_blog h4 {
+        text-align: center;
+        margin-left: 0;
+    }
+    #pag_blog_interno #geral_blog .mais_noticias {
+        margin-top: 0;
+    }
+    #pag_blog_interno #geral_blog .esquerda {
+        padding-left: 0;
+    }
+    #pag_blog_interno #geral_blog .esquerda .mask_img:not(#geral_blog .galeria_blog .mask_img),
+    #geral_blog .galeria_blog ul {
+        width: 100%;
+    }
+    #pag_blog_interno #geral_blog .esquerda p {
+        max-width: unset;
+    }
+    #pag_marcas #banner .conteudo .mask_img {
+        height: 240px;
+    }
+    #produtos_marca .listagem {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    #pag_organoturismo #banner .mask_img {
+        min-height: 332px !important;
+    }
+    #pag_fale_conosco #banner .centro {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+    }
+    #pag_fale_conosco #banner h2 {
+        font-size: 34px;
+    }
+    #pag_fale_conosco #banner h3 {
+        font-size: 18px;
+    }
+    #pag_fale_conosco #banner p, #pag_fale_conosco #banner a {
+        font-size: 18px;
+    }
+    #pag_fale_conosco #banner article {
+        text-align: center;
+    }
+    #pag_fale_conosco #banner {
+        height: fit-content;
+        padding-bottom: 30px;
+    }
+    #conteudo_fale_conosco .centro {
+        max-width: calc(100% - 80px);
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    #conteudo_fale_conosco .esquerda,
+    #conteudo_fale_conosco .direita {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    header .centro {
+        width: calc(100% - 80px);
+    }
+    #pag_quem_somos #banner .conteudo, #pag_qualidade #banner .conteudo, #pag_organoturismo #banner .conteudo, #pag_organoturismo_interno #banner .conteudo, #pag_marcas #banner .conteudo {
+        position: relative;
+        transform: unset;
+        top: unset;
+        left: unset;
+        z-index: 2;
+    }
+    #pag_quem_somos #banner .mask_img, #pag_qualidade #banner .mask_img, #pag_organoturismo #banner .mask_img, #pag_organoturismo_interno #banner .mask_img, #pag_marcas #banner .mask_img:not(#pag_marcas #banner .conteudo .mask_img) {
+        height: 100% !important;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    #pag_quem_somos #banner .mask_img img, #pag_qualidade #banner .mask_img img, #pag_marcas #banner .mask_img img:not(#pag_marcas #banner .conteudo .mask_img img) {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    #banner .mask_img:not(#pag_marcas #banner .conteudo .mask_img), #banner2 .mask_img {
+        min-height: unset;
+    }
+    #pag_organoturismo #banner .mask_img img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    #pag_organoturismo #banner .conteudo {
+        bottom: 0;
+    }
+    #experiencias .centro {
+        padding-top: 46px;
+    }
+    #galeria_fotos .centro {
+        width: calc(100% - 40px);
+    }
+    #galeria_fotos ul {
+        grid-template-columns: unset;
+        grid-auto-columns: 85%;
+        grid-auto-flow: column;
+        column-gap: 14px;
+        overflow-x: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    #galeria_fotos ul::-webkit-scrollbar {
+        display: none;  /* Safari and Chrome */
+        opacity: 0;
+        width: 0;
+        background: transparent;
+    }
+    .bt_flutuante_atendimento {
+        right: 10px;
+        bottom: 80px;
+        z-index: 9;
+    }
+    .listagem_marcas li .mask_img img {
+        max-width: unset;
+    }
+}
+@media(max-width: 830px) {
+    #quem_somos .bottom .mask_img h3 {
+        margin-left: 90px;
+    }
+    #quem_somos .bottom .mask_img .conteudo {
+        background: url(../imagens/forma_quem_somos.png) left bottom no-repeat;
+        background-size: 720px;
+    }
+}
+@media(max-width: 600px) {
+    #quem_somos .bottom > div {
+        max-width: calc(100% - 40px);
+    }
+    #banner .passador span, #banner2 .passador span, #quem_somos .passador span {
+        background-size: 40px !important;
+        width: 50px;
+        height: 50px;
+    }
+    #quem_somos .anterior {
+        left: -20px;
+    }
+    #quem_somos .proximo {
+        right: -20px;
+    }
+    #quem_somos .bottom .mask_img h3 {
+        padding-left: 40px;
+        padding-right: 55px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #quem_somos .bottom .mask_img .conteudo {
+        background: url(../imagens/forma_quem_somos.png) left -80px bottom no-repeat;
+        background-size: 700px;
+    }
+    #quem_somos .bottom .mask_img {
+        height: 250px;
+    }
+    .listagem_marcas {
+        gap: 14px;
+    }
+    .listagem_marcas li {
+        padding-top: 185px;
+    }
+    .listagem_marcas .organovita {
+        background-size: 120px;
+    }
+    .listagem_marcas .uvaso {
+        background: url(../imagens/marca2.png) center top 45px no-repeat;
+        background-size: 140px;
+    }
+    .listagem_marcas .organobio {
+        background: url(../imagens/marca3.png) center top 70px no-repeat;
+        background-size: 140px;
+    }
+    .listagem_marcas .sua_marca {
+        background-size: 130px;
+    }
+    #pag_index #banner .passador span {
+        width: 40px;
+        height: 40px;
+    }
+    footer form input[type="email"] {
+        width: calc(100% - 4px);
+    }
+    footer .sociais a {
+        width: 55px;
+        height: 55px;
+    }
+    main .listagem_produtos {
+        margin-left: 0;
+    }
+    main .listagem_produtos a {
+        grid-template-columns: 110px 230px;
+    }
+    main .listagem_produtos h2 {
+        margin-top: 25px;
+    }
+    main .listagem_produtos .comprar {
+        grid-template-columns: 130px 112px;
+    }
+    #loja h2:not(main .listagem_produtos h2, #produto_comprar h2), #mais_vendidos h2:not(main .listagem_produtos h2) {
+        font-size: 34px;
+        line-height: 42px;
+        text-align: center;
+    }
+    #banner_duplo .sustentabilidade, #banner_duplo .qualidade {
+        box-sizing: border-box;
+        max-width: 100%;
+        width: 100%;
+        background-size: cover;
+        padding: 30px 20px !important;
+    }
+    #banner_duplo h2 {
+        font-size: 34px;
+    }
+    #novidades .centro {
+        padding-top: 30px;
+    }
+    .listagem_novidades {
+        max-width: calc(100% - 40px);
+    }
+    .listagem_novidades h3 {
+        font-size: 20px;
+        line-height: 24px;
+    }
+    .listagem_novidades .mais_noticias {
+        flex-direction: column;
+    }
+    .listagem_novidades .mask_img {
+        border-radius: 12px !important;
+    }
+    #pag_quem_somos #banner .conteudo, #pag_qualidade #banner .conteudo, #pag_organoturismo #banner .conteudo, #pag_organoturismo_interno #banner .conteudo, #pag_marcas #banner .conteudo {
+        max-width: calc(100% - 40px);
+    }
+    #pag_quem_somos #banner article, #pag_qualidade #banner article, #pag_organoturismo #banner article, #pag_organoturismo_interno #banner article, #pag_marcas #banner article {
+        width: 100%;
+        padding: 30px !important;
+    }
+    #banner h3:not(#pag_index #banner h3, #pag_fale_conosco #banner h3) {
+        font-size: 30px;
+        height: 76px;
+        padding-left: 50px;
+        padding-right: 65px;
+        transform: unset;
+        margin: 0 auto !important;
+    }
+    #banner h3 .linha1, #banner h3 .linha2 {
+        width: 50px !important;
+        height: 3px !important;
+    }
+    #sobre .mask_img {
+        height: 550px;
+    }
+    #video .mask_video .bt_play {
+        width: calc(100% - 40px);
+        font-size: 14px;
+    }
+    /*#timeline li::after {
+        display: none;
+    }*/
+    #timeline ul,
+    .listagem_experiencias {
+        grid-template-columns: 1fr;
+    }
+    #timeline li {
+        padding-left: 0;
+    }
+    .listagem_certificacoes {
+        grid-auto-columns: 85%;
+        column-gap: 14px;
+    }
+    .listagem_certificacoes .usda h3, .listagem_certificacoes .ecocert h3, .listagem_certificacoes .eureciclo h3, .listagem_certificacoes .svb h3 {
+        margin-top: 0;
+    }
+    .listagem_certificacoes li {
+        padding-top: 260px;
+    }
+    #pag_quem_somos #banner h2, #sobre h2, #pag_qualidade #banner h2, #pag_organoturismo #banner h2, #pag_organoturismo_interno #banner h2, #pag_marcas #banner h2 {
+        font-size: 34px;
+    }
+    .listagem_experiencias h3 {
+        font-size: 22px;
+    }
+    #evento_aberto .imagens {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #evento_aberto .imagens li:nth-child(2) {
+        display: none;
+    }
+    #evento_aberto .dia_selecionado {
+        flex-direction: column;
+        row-gap: 5px;
+    }
+    #evento_aberto .direita .calendario {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+    }
+    #evento_aberto .direita .calendario img {
+        display: block;
+        max-width: 100%;
+        z-index: 1;
+        position: relative;
+        width: 100%;
+        height: inherit;
+        object-fit: cover;
+    }
+    #evento_aberto .botoes .whats {
+        padding-left: 44px;
+        padding-right: 22px;
+    }
+    #evento_aberto .botoes .mapa {
+        padding-left: 47px;
+        padding-right: 20px;
+    }
+    #geral_blog .filtros {
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+    #geral_blog .mais_noticias .noticias_esquerda a {
+        grid-template-columns: 1fr;
+    }
+    #geral_blog .mais_noticias .noticias_esquerda article {
+        padding-left: 0;
+    }
+    #geral_blog :is(h1,h2).principal span {
+        width: calc(50% - 125px);
+    }
+    #geral_blog .mais_noticias .noticias_esquerda .mask_img, #geral_blog .mais_noticias .direita .top .mask_img, #geral_blog .mask_video {
+        width: 100%;
+    }
+    #pag_blog_interno #geral_blog :is(h1,h2).titulo {
+        font-size: 32px;
+        line-height: 32px;
+    }
+    #pag_blog_interno #geral_blog .esquerda .mask_img:not(#geral_blog .galeria_blog .mask_img) {
+        height: 300px;
+    }
+    #pag_marcas #banner .mask_img:not(#pag_marcas #banner .conteudo .mask_img) {
+        min-height: 970px;
+    }
+    #categorias h2, #quem_somos .bottom h2, #marcas h2, #banner_duplo h2, #novidades h2, #certificacoes h2, #timeline h2, #geral_blog :is(h1,h2).principal {
+        font-size: 32px;
+    }
+    header .centro {
+        width: calc(100% - 40px);
+    }
+    #pag_organoturismo #banner .mask_img {
+        min-height: 200px !important;
+    }
+    #conteudo_fale_conosco .centro {
+        max-width: calc(100% - 40px);
+    }
+    #chamada h2 {
+        font-size: 40px;
+        line-height: 44px;
+    }
+    header .centro {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    footer .meio .logo {
+        width: 120px;
+        height: 139px;
+        background-size: contain;
+    }
+    #geral_blog .toppost .mask_img {
+        height: 400px;
+    }
+    #geral_blog .mais_noticias .direita .noticias_meio h3 {
+        line-height: 24px;
+    }
+    #galeria_fotos h2 {
+        font-size: 34px;
+    }
+    .listagem_novidades .mais_noticias .mask_img {
+        padding-top: 40%;
+    }
+    #pag_blog_interno .mask_video {
+        max-height: 300px;
+    }
+    #conteudo_fale_conosco form .linha4 {
+        grid-row: unset;
+    }
+    .span2,
+    .span3 {
+        grid-column: span 5;
+    }
+}
+@media(max-width: 400px) {
+    main .listagem_produtos a {
+        grid-template-columns: 100px 210px;
+    }
+    main .listagem_produtos h2 {
+        margin-top: 10px;
+    }
+    main .listagem_produtos .comprar {
+        grid-template-columns: 130px 82px;
+    }
+    footer .sociais a {
+        width: 48px;
+        height: 48px;
+    }
+    footer form input[type="submit"] {
+        text-indent: -9999px;
+    }
+    #banner h3:not(#pag_index #banner h3, #pag_fale_conosco #banner h3),
+    #quem_somos .bottom .mask_img h3 {
+        font-size: 28px;
+        padding-left: 25px;
+        padding-right: 40px;
+    }
+    #banner h3 .linha1, #banner h3 .linha2,
+    #quem_somos .bottom .mask_img h3 .linha1, #quem_somos .bottom .mask_img h3 .linha2 {
+        width: 30px !important;
+        height: 3px !important;
+    }
+    #video .mask_video .bt_play {
+        background-size: 42px;
+        padding-top: 60px;
+        font-size: 18px;
+    }
+    #chamada h2 {
+        font-size: 38px;
+        line-height: 42px;
+    }
+    footer .top .novidades h2 {
+        font-size: 34px;
+    }
+    #pag_quem_somos #banner h2, #sobre h2, #pag_qualidade #banner h2, #pag_organoturismo #banner h2, #pag_organoturismo_interno #banner h2, #pag_marcas #banner h2 {
+        font-size: 28px;
+    }
+    #geral_blog :is(h1,h2).principal span {
+        width: calc(50% - 110px);
+    }
+    #geral_blog .toppost span.conteudo h2 {
+        font-size: 20px;
+        line-height: 22px;
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 25px;
+    }
+    #quem_somos .bottom .mask_img h3 {
+        margin-bottom: 25px;
+    }
+    #pag_marcas #banner .conteudo .mask_img {
+        height: 180px;
+    }
+    #quem_somos h2 {
+        font-size: 34px;
+    }
+    #sobre .mask_img {
+        height: 480px;
+    }
+    #quem_somos p,
+    #quem_somos .bottom p,
+    #marcas p,
+    #banner_duplo p
+    #avaliacoes_google p {
+        font-size: 18px;
+        line-height: 26px;
+    }
+    .listagem_certificacoes h3 {
+        font-size: 25px;
+    }
+    #geral_blog .toppost .mask_img {
+        height: 500px;
+    }
+    #pag_blog_interno #geral_blog :is(h1,h2).titulo {
+        font-size: 28px;
+        line-height: 28px;
+        margin-top: -5px;
+    }
+    #pag_marcas #quem_somos .centro .bottom {
+        margin-top: 40px;
+    }
+    #produtos_marca h2 {
+        font-size: 34px;
+        margin-top: 40px;
+        margin-bottom: 25px;
+    }
+    #pag_blog_interno .mask_video {
+        max-height: 250px;
+    }
+    #banner h3 .linha1, #banner h3 .linha2, #quem_somos .bottom .mask_img h3 .linha1, #quem_somos .bottom .mask_img h3 .linha2 {
+        display: none;
+    }
+    #banner h3:not(#pag_index #banner h3, #pag_fale_conosco #banner h3), #quem_somos .bottom .mask_img h3 {
+        padding: 0;
+    }
+}
+@media(max-width: 350px) {
+    .listagem_marcas {
+        grid-auto-columns: 100%;
+    }
+    #banner h3 .linha1, #banner h3 .linha2, #quem_somos .bottom .mask_img h3 .linha1, #quem_somos .bottom .mask_img h3 .linha2 {
+        display: none;
+    }
+    #banner h3:not(#pag_index #banner h3, #pag_fale_conosco #banner h3), #quem_somos .bottom .mask_img h3 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    #categorias h2, #quem_somos .bottom h2, #marcas h2, #banner_duplo h2, #novidades h2, #certificacoes h2, #timeline h2, #geral_blog :is(h1,h2).principal {
+        font-size: 28px;
+    }
+    .listagem_novidades h3,
+    .listagem_novidades .mais_noticias h3 {
+        font-size: 18px;
+        line-height: 22px;
+    }
+    footer .sociais a {
+        width: 41px;
+        height: 41px;
+    }
+    #pag_quem_somos #banner p, #pag_qualidade #banner p, #pag_organoturismo #banner p, #pag_organoturismo_interno #banner p, #pag_marcas #banner p {
+        font-size: 17px;
+        line-height: 24px;
+    }
+    #sobre .mask_img {
+        height: 400px;
+    }
+    #pag_quem_somos #banner h2, #sobre h2, #pag_qualidade #banner h2, #pag_organoturismo #banner h2, #pag_organoturismo_interno #banner h2, #pag_marcas #banner h2 {
+        font-size: 25px;
+    }
+    footer .top .novidades h2 {
+        font-size: 30px;
+    }
+    #geral_blog .toppost .mask_img {
+        height: 480px;
+    }
+    #geral_blog .mais_noticias .noticias_esquerda h2, #geral_blog .mais_noticias .direita h2.destaques, #geral_blog .mais_noticias .direita h3 {
+        font-size: 20px;
+    }
+    #geral_blog .compartilhar {
+        flex-direction: column;
+        row-gap: 8px;
+    }
+    #pag_marcas #banner .conteudo .mask_img {
+        height: 150px;
+    }
+}

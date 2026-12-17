@@ -1,0 +1,195 @@
+/* Estilos das partes novas (páginas de texto, perguntas, tabelas), nas cores e fontes do site antigo. */
+:root {
+  --verde: #ceda86;
+  --verde-escuro: #263b2b;
+  --vinho: #5a3c3d;
+  --creme: #f2eee9;
+  --texto: #5e5e5e;
+}
+.texto_novo h2,
+.texto_novo h3 {
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  color: var(--vinho);
+  max-width: 675px;
+  text-align: left;
+}
+.texto_novo h2 { font-size: 26px; line-height: 32px; font-weight: bold; margin-top: 36px; }
+.texto_novo h3 { font-size: 20px; line-height: 26px; font-weight: bold; margin-top: 26px; }
+.texto_novo ul,
+.texto_novo ol {
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 26px;
+  color: var(--texto);
+  max-width: 675px;
+  margin-top: 14px;
+  padding-left: 22px;
+}
+.texto_novo ul li { list-style: disc; margin-top: 6px; }
+.texto_novo ol li { list-style: decimal; margin-top: 6px; }
+.texto_novo li a,
+.texto_novo td a { color: #8a9a3c; text-decoration: underline; }
+.texto_novo strong { font-weight: bold; color: #4a4a4a; }
+.texto_novo img { max-width: 100%; height: auto; border-radius: 14px; margin-top: 20px; }
+.texto_novo .mask_video { margin-top: 20px; max-width: 675px; }
+.texto_novo .mask_video iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 14px; }
+.texto_novo table {
+  width: 100%;
+  max-width: 675px;
+  border-collapse: collapse;
+  margin-top: 18px;
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-size: 15px;
+  line-height: 21px;
+  color: var(--texto);
+}
+.texto_novo th { background: var(--verde); color: var(--verde-escuro); text-align: left; padding: 9px 10px; font-weight: bold; }
+.texto_novo td { border-bottom: 1px solid #e4ded6; padding: 9px 10px; vertical-align: top; }
+.texto_novo tr:nth-child(even) td { background: #faf8f5; }
+
+/* Perguntas frequentes (abre e fecha) */
+.perguntas { max-width: 675px; margin-top: 18px; }
+.perguntas details {
+  background: var(--creme);
+  border-radius: 14px;
+  padding: 14px 18px;
+  margin-top: 10px;
+}
+.perguntas summary {
+  cursor: pointer;
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-weight: bold;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--vinho);
+  list-style: none;
+}
+.perguntas summary::after { content: '+'; float: right; color: #8a9a3c; font-size: 22px; }
+.perguntas details[open] summary::after { content: '–'; }
+.perguntas details p { margin-top: 10px !important; }
+
+/* Caixa de destaque / chamada */
+.chamada_nova {
+  background: var(--verde-escuro);
+  color: #fff;
+  border-radius: 18px;
+  padding: 24px 26px;
+  margin-top: 30px;
+  max-width: 675px;
+  box-sizing: border-box;
+}
+.chamada_nova h2, .chamada_nova p { color: #fff !important; margin-top: 0 !important; }
+.chamada_nova p { margin-top: 8px !important; }
+.chamada_nova a.bt_novo,
+a.bt_novo {
+  display: inline-block;
+  margin-top: 14px;
+  background: var(--verde);
+  color: var(--verde-escuro) !important;
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-weight: bold;
+  text-decoration: none !important;
+  padding: 10px 22px;
+  border-radius: 24px;
+}
+
+/* Lista de prêmios */
+.lista_premios { max-width: 675px; margin-top: 16px; }
+#pag_blog_interno #geral_blog .esquerda .lista_premios p.ano {
+  font-family: 'Lexend', sans-serif;
+  font-weight: bold;
+  font-size: 22px;
+  color: #8a9a3c;
+  margin-top: 26px;
+}
+.lista_premios .premio {
+  border-left: 4px solid var(--verde);
+  padding: 6px 0 6px 14px;
+  margin-top: 10px;
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-size: 16px;
+  line-height: 23px;
+  color: var(--texto);
+}
+.lista_premios .premio b { color: var(--vinho); display: block; }
+
+/* Data e autor dos posts */
+.data_post { font-family: 'Lexend', sans-serif; font-size: 14px; color: #a1a1a1; margin-top: 18px; }
+
+/* Botão do WhatsApp nos formulários: aviso */
+.aviso_whats { font-size: 13px !important; color: #8a8a8a !important; }
+
+@media (max-width: 760px) {
+  .texto_novo h2 { font-size: 22px; line-height: 28px; }
+  .texto_novo table { font-size: 13px; }
+  .texto_novo th, .texto_novo td { padding: 7px 6px; }
+}
+
+/* Nota real do Google na seção Avaliações da página inicial */
+#avaliacoes_google p.nota_google {
+  font-family: 'Lexend', 'Figtree', sans-serif;
+  font-size: 22px;
+  color: var(--verde-escuro);
+  margin: 10px 0 14px;
+  text-align: center;
+}
+#avaliacoes_google p.nota_google strong { font-weight: 700; }
+
+/* Textos das avaliações do Google (só aparecem quando há a chave do Google) */
+#avaliacoes_google .avaliacoes_lista {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  width: 100%;
+  max-width: 1200px;
+}
+#avaliacoes_google .avaliacoes_lista li {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(38, 59, 43, 0.08);
+  border-radius: 18px;
+  padding: 20px 22px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+#avaliacoes_google .avaliacoes_lista .nota { color: #f5b400; font-size: 20px; letter-spacing: 2px; }
+#avaliacoes_google .avaliacoes_lista blockquote {
+  margin: 10px 0 12px;
+  font-family: 'Lexend', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--texto);
+  flex: 1;
+}
+#avaliacoes_google .avaliacoes_lista p.autor {
+  margin: 0;
+  font-family: 'Figtree', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--verde-escuro);
+  text-align: left;
+}
+#avaliacoes_google .avaliacoes_lista p.autor a { color: var(--verde-escuro); font-weight: 700; }
+#avaliacoes_google .avaliacoes_lista .fonte { color: #888; }
+
+/* Banners da página inicial (17/12/2026): a imagem aparece inteira, sem cortar o texto que vem dentro dela.
+   Computador: proporção do banner (1600x750). Celular (até 700px): versão quadrada, abaixo do menu. */
+#pag_index #banner .mask_img {
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 1600 / 750;
+}
+#pag_index #banner .mask_img picture { display: block; width: 100%; height: 100%; }
+#pag_index #banner .mask_img img { width: 100% !important; height: 100%; object-fit: cover; }
+@media (max-width: 1000px) {
+  #pag_index #banner { padding-top: 96px; }
+  #pag_index #banner .mask_img { border-radius: 24px !important; width: auto !important; margin: 0 12px !important; }
+}
+@media (max-width: 700px) {
+  #pag_index #banner .mask_img { aspect-ratio: 1 / 1; }
+}
