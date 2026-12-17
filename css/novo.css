@@ -177,6 +177,17 @@ a.bt_novo {
 #avaliacoes_google .avaliacoes_lista p.autor a { color: var(--verde-escuro); font-weight: 700; }
 #avaliacoes_google .avaliacoes_lista .fonte { color: #888; }
 
+/* Rodapé (17/12/2026): a lista Institucional cresceu (Prêmios, Marca Própria, Blog, Perguntas, Export) e o
+   FONE/WHATS, presos a uma altura fixa, ficavam por cima dos links. Agora ficam abaixo das listas, alinhados,
+   e o rodapé deixa espaço para o logo que sobe da faixa verde-clara. */
+footer .nav_institucional,
+footer .nav_loja { padding-bottom: 48px; }
+footer .nav_institucional h3,
+footer .nav_loja h3 { bottom: 0 !important; }
+@media (min-width: 1001px) {
+  footer .top { padding-bottom: 104px; }
+}
+
 /* Texto só para leitores de tela e Google (não aparece na tela) */
 .so_leitor {
   position: absolute !important;
